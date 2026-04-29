@@ -21,7 +21,7 @@ services:
     build: ./server
     container_name: storage_server
     ports:
-      - "8080:8080"
+      - "0.0.0.0:8080:8080"
     volumes:
       - ./uploads:/app/uploads
     depends_on:
